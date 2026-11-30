@@ -31,14 +31,20 @@ La clave nunca se guarda en el repositorio.
 ### Configurar las credenciales
 
 ```bash
+# Token de GitLab desde la configuración de glab
+GL_TOKEN="$(python3 -c "import re;print(re.search(r'^\s*token:\s*(\S+)',open('$HOME/.config/glab-cli/config.yml').read(),re.M).group(1))")"
+
 # GitLab -> GitHub secrets (GitHub Actions)
-glab auth token | gh secret set GL_TOKEN -R BENDER35/sc_autoinst_C50_C20
-glab auth token | gh secret set GITLAB_TOKEN -R BENDER35/sc_autoinst_C50_C20
+printf '%s' "$GL_TOKEN" | gh secret set GL_TOKEN -R BENDER35/sc_autoinst_C50_C20
+printf '%s' "$GL_TOKEN" | gh secret set GITLAB_TOKEN -R BENDER35/sc_autoinst_C50_C20
 
 # GitHub -> GitLab variable (GitLab CI)
 gh auth token | glab variable set GH_TOKEN -R BENDER_5000/sc_autoinst_C50_C20 \
   --masked --protected
 ```
+
+> `glab auth token` no está disponible en todas las versiones de `glab`; por eso
+> se lee directamente `$HOME/.config/glab-cli/config.yml`.
 
 ## Verificación manual
 
