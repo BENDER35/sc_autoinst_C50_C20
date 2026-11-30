@@ -1,0 +1,3427 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "generatedAt": "2026-11-30T08:27:37+01:00",
+  "targetSystem": "Ubuntu 26.04.1 LTS (equipo C50)",
+  "sourceSystem": "Ubuntu 26.04.1 LTS (C50)",
+  "defaults": {
+    "reserveGB": 15,
+    "maxBatch": 20
+  },
+  "legend": {
+    "install": "instalar con apt",
+    "native": "ya lo aporta el sistema",
+    "manual": "requiere repositorio externo o intervencion",
+    "skip": "no aplica"
+  },
+  "apps": [
+    {
+      "id": "firefox",
+      "name": "Mozilla Firefox",
+      "origin": "Snap: firefox",
+      "category": "Navegacion",
+      "action": "install",
+      "sizeMB": 300,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Mozilla Firefox",
+      "apt": [
+        "firefox"
+      ]
+    },
+    {
+      "id": "chrome",
+      "name": "Google Chrome",
+      "origin": "APT: google-chrome-stable",
+      "category": "Navegacion",
+      "action": "manual",
+      "sizeMB": 450,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Google Chrome no esta en los repos de Ubuntu: anade el repo oficial de Google o descarga el RPM. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Google Chrome",
+      "apt": null
+    },
+    {
+      "id": "brave",
+      "name": "Brave",
+      "origin": "APT: brave-browser; /opt/brave.com",
+      "category": "Navegacion",
+      "action": "manual",
+      "sizeMB": 400,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Brave requiere su repositorio oficial: sudo apt config-manager --add-repo https://brave.com/rpm/brave.repo En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Brave",
+      "apt": null
+    },
+    {
+      "id": "opera",
+      "name": "Opera",
+      "origin": "APT: opera-stable",
+      "category": "Navegacion",
+      "action": "manual",
+      "sizeMB": 350,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Opera requiere su repositorio oficial o el RPM de opera.com. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Opera",
+      "apt": null
+    },
+    {
+      "id": "librewolf",
+      "name": "LibreWolf",
+      "origin": "APT: librewolf",
+      "category": "Navegacion",
+      "action": "install",
+      "sizeMB": 300,
+      "flatpak": "io.gitlab.librewolf-community",
+      "arch": "any",
+      "optional": false,
+      "notes": "LibreWolf se instala desde Flathub.",
+      "targetName": "LibreWolf",
+      "apt": null
+    },
+    {
+      "id": "waterfox",
+      "name": "Waterfox",
+      "origin": "Flatpak: Waterfox",
+      "category": "Navegacion",
+      "action": "install",
+      "sizeMB": 300,
+      "flatpak": "net.waterfox.waterfox",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Waterfox",
+      "apt": null
+    },
+    {
+      "id": "tor-browser",
+      "name": "Tor Browser",
+      "origin": "APT: torbrowser-launcher",
+      "category": "Navegacion",
+      "action": "manual",
+      "sizeMB": 250,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Tor Browser no se distribuye en Flathub de forma oficial: descargalo desde torproject.org. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Tor Browser",
+      "apt": null
+    },
+    {
+      "id": "google-earth",
+      "name": "Google Earth Pro",
+      "origin": "APT: google-earth-pro-stable",
+      "category": "Navegacion",
+      "action": "manual",
+      "sizeMB": 300,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Google Earth Pro requiere el RPM oficial de Google. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Google Earth Pro",
+      "apt": null
+    },
+    {
+      "id": "httrack",
+      "name": "HTTrack Website Copier",
+      "origin": "APT: httrack, webhttrack",
+      "category": "Navegacion",
+      "action": "install",
+      "sizeMB": 40,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "La interfaz web WebHTTrack no se instala: se usa el motor con CLI.",
+      "targetName": "HTTrack Website Copier",
+      "apt": [
+        "httrack"
+      ]
+    },
+    {
+      "id": "gnome-web",
+      "name": "GNOME Web (Epiphany)",
+      "origin": "Flatpak: Web",
+      "category": "Navegacion",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Epiphany es el navegador de GNOME; se instala con apt y funciona tambien en KDE/XFCE/Wayland.",
+      "targetName": "GNOME Web (Epiphany)",
+      "apt": [
+        "epiphany"
+      ]
+    },
+    {
+      "id": "midori",
+      "name": "Midori",
+      "origin": "APT: midori; /opt/midori",
+      "category": "Navegacion",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Midori no esta en los repos de Ubuntu; usa Firefox o compilalo desde el codigo. En C50 revisa si ya está instalado; el script lo detecta por dpkg. Disponible también como paquete APT en C50.",
+      "targetName": "Midori",
+      "apt": [
+        "midori"
+      ]
+    },
+    {
+      "id": "z-library",
+      "name": "Z-Library (escritorio)",
+      "origin": "APT: z-library; Z-Library.desktop",
+      "category": "Navegacion",
+      "action": "skip",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Es una aplicacion web: abre el sitio en el navegador.",
+      "targetName": "Z-Library (escritorio)",
+      "apt": null
+    },
+    {
+      "id": "thunderbird",
+      "name": "Mozilla Thunderbird",
+      "origin": "Snap: thunderbird",
+      "category": "Comunicacion",
+      "action": "install",
+      "sizeMB": 250,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Mozilla Thunderbird",
+      "apt": [
+        "thunderbird"
+      ]
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram Desktop",
+      "origin": "Snap: telegram-desktop",
+      "category": "Comunicacion",
+      "action": "install",
+      "sizeMB": 200,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Telegram Desktop",
+      "apt": [
+        "telegram-desktop"
+      ]
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "origin": "APT: signal-desktop; /opt/Signal",
+      "category": "Comunicacion",
+      "action": "manual",
+      "sizeMB": 250,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Signal Desktop requiere el repo firmado de signal.org. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Signal",
+      "apt": null
+    },
+    {
+      "id": "element",
+      "name": "Element",
+      "origin": "APT: element-desktop; /opt/Element",
+      "category": "Comunicacion",
+      "action": "install",
+      "sizeMB": 200,
+      "flatpak": "im.riot.Riot",
+      "arch": "any",
+      "optional": false,
+      "notes": "Cliente Matrix Element. Si el ID cambio en Flathub, busca 'Element'.",
+      "targetName": "Element",
+      "apt": null
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "origin": "APT: discord",
+      "category": "Comunicacion",
+      "action": "install",
+      "sizeMB": 300,
+      "flatpak": "com.discordapp.Discord",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Discord",
+      "apt": null
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "origin": "APT: zoom; /opt/zoom",
+      "category": "Comunicacion",
+      "action": "install",
+      "sizeMB": 300,
+      "flatpak": "us.zoom.Zoom",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Zoom",
+      "apt": null
+    },
+    {
+      "id": "pidgin",
+      "name": "Pidgin",
+      "origin": "Flatpak: Pidgin",
+      "category": "Comunicacion",
+      "action": "install",
+      "sizeMB": 100,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Disponible como fórmula; requiere XQuartz para algunas interfaces.",
+      "targetName": "Pidgin",
+      "apt": [
+        "pidgin"
+      ]
+    },
+    {
+      "id": "teamviewer",
+      "name": "TeamViewer",
+      "origin": "APT: teamviewer; /opt/teamviewer",
+      "category": "Comunicacion",
+      "action": "install",
+      "sizeMB": 200,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "TeamViewer requiere el RPM oficial; el uso comercial necesita licencia. En C50 revisa si ya está instalado; el script lo detecta por dpkg. Disponible también como paquete APT en C50.",
+      "targetName": "TeamViewer",
+      "apt": [
+        "teamviewer"
+      ]
+    },
+    {
+      "id": "anydesk",
+      "name": "AnyDesk",
+      "origin": "APT: anydesk",
+      "category": "Comunicacion",
+      "action": "install",
+      "sizeMB": 120,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "AnyDesk requiere el repositorio oficial de anydesk.com. En C50 revisa si ya está instalado; el script lo detecta por dpkg. Disponible también como paquete APT en C50.",
+      "targetName": "AnyDesk",
+      "apt": [
+        "anydesk"
+      ]
+    },
+    {
+      "id": "rustdesk",
+      "name": "RustDesk",
+      "origin": "APT: rustdesk",
+      "category": "Comunicacion",
+      "action": "install",
+      "sizeMB": 120,
+      "flatpak": "com.rustdesk.RustDesk",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "RustDesk",
+      "apt": null
+    },
+    {
+      "id": "realvnc-viewer",
+      "name": "RealVNC Viewer",
+      "origin": "APT: realvnc-vnc-viewer",
+      "category": "Comunicacion",
+      "action": "manual",
+      "sizeMB": 80,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "RealVNC Viewer: descarga el RPM/deb desde realvnc.com. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "RealVNC Viewer",
+      "apt": null
+    },
+    {
+      "id": "realvnc-server",
+      "name": "RealVNC Server",
+      "origin": "APT: realvnc-vnc-server",
+      "category": "Comunicacion",
+      "action": "skip",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Ubuntu incluye TigerVNC como servidor VNC; no hace falta RealVNC Server.",
+      "targetName": "RealVNC Server",
+      "apt": null
+    },
+    {
+      "id": "warp",
+      "name": "Warp Terminal",
+      "origin": "APT: warp-terminal; /opt/warpdotdev",
+      "category": "Comunicacion",
+      "action": "manual",
+      "sizeMB": 150,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Warp Terminal no tiene paquete Ubuntu estable; revisa warp.dev antes de instalar. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Warp Terminal",
+      "apt": null
+    },
+    {
+      "id": "weylus",
+      "name": "Weylus",
+      "origin": "APT: weylus",
+      "category": "Comunicacion",
+      "action": "manual",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Weylus requiere compilacion o binario publicado; no hay paquete Ubuntu. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Weylus",
+      "apt": null
+    },
+    {
+      "id": "kdeconnect",
+      "name": "KDE Connect",
+      "origin": "APT: kdeconnect",
+      "category": "Comunicacion",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "KDE Connect funciona en cualquier entorno de escritorio; el demonio es independiente del DE.",
+      "targetName": "KDE Connect",
+      "apt": [
+        "kdeconnectd"
+      ]
+    },
+    {
+      "id": "onboard",
+      "name": "Onboard (teclado en pantalla)",
+      "origin": "APT: onboard",
+      "category": "Comunicacion",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Onboard (teclado en pantalla)",
+      "apt": [
+        "onboard"
+      ]
+    },
+    {
+      "id": "droidcam",
+      "name": "DroidCam",
+      "origin": "APT: droidcam; /usr/local/bin/droidcam",
+      "category": "Comunicacion",
+      "action": "manual",
+      "sizeMB": 100,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "DroidCam publica scripts/RPM no oficiales; sigue las instrucciones de la web. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "DroidCam",
+      "apt": null
+    },
+    {
+      "id": "vlc",
+      "name": "VLC media player",
+      "origin": "APT: vlc",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 250,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "VLC media player",
+      "apt": [
+        "vlc"
+      ]
+    },
+    {
+      "id": "obs",
+      "name": "OBS Studio",
+      "origin": "APT: obs-studio",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 400,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "También sustituye a Kazam y vokoscreenNG.",
+      "targetName": "OBS Studio",
+      "apt": [
+        "obs-studio"
+      ]
+    },
+    {
+      "id": "kdenlive",
+      "name": "Kdenlive",
+      "origin": "Flatpak: Kdenlive",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 300,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Kdenlive",
+      "apt": [
+        "kdenlive"
+      ]
+    },
+    {
+      "id": "openshot",
+      "name": "OpenShot",
+      "origin": "Flatpak: OpenShot Video Editor",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 300,
+      "flatpak": "org.openshot.OpenShot",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "OpenShot",
+      "apt": null
+    },
+    {
+      "id": "shotcut",
+      "name": "Shotcut",
+      "origin": "Flatpak: Shotcut",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 300,
+      "flatpak": "org.shotcut.Shotcut",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Shotcut",
+      "apt": null
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "origin": "Flatpak: Audacity",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 180,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Audacity",
+      "apt": [
+        "audacity"
+      ]
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg",
+      "origin": "APT: ffmpeg; Snap: ffmpeg-2404",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 150,
+      "flatpak": null,
+      "arch": "any",
+      "optional": true,
+      "notes": "ffmpeg de Ubuntu vive en repositorios adicionales. Habilitalo con --enable-nonfree o instala el repo manualmente.",
+      "targetName": "FFmpeg",
+      "apt": [
+        "ffmpeg"
+      ]
+    },
+    {
+      "id": "kodi",
+      "name": "Kodi",
+      "origin": "Flatpak: Kodi",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 300,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Kodi",
+      "apt": [
+        "kodi"
+      ]
+    },
+    {
+      "id": "stremio",
+      "name": "Stremio",
+      "origin": "Flatpak: Stremio",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 200,
+      "flatpak": "com.stremio.Stremio",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Stremio",
+      "apt": null
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "origin": "APT: spotify-client; /opt/spotify",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 250,
+      "flatpak": "com.spotify.Client",
+      "arch": "any",
+      "optional": false,
+      "notes": "Sustituye al TUI ncspot.",
+      "targetName": "Spotify",
+      "apt": null
+    },
+    {
+      "id": "ncspot",
+      "name": "ncspot",
+      "origin": "Snap: ncspot",
+      "category": "Multimedia",
+      "action": "manual",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "ncspot no tiene paquete Ubuntu estable: cargo install ncspot o usa la version de Snap desde Flatpak si existe. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "ncspot",
+      "apt": null
+    },
+    {
+      "id": "jdownloader",
+      "name": "JDownloader",
+      "origin": "Flatpak: JDownloader",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 150,
+      "flatpak": "org.jdownloader.JDownloader",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "JDownloader",
+      "apt": null
+    },
+    {
+      "id": "yt-dlp",
+      "name": "yt-dlp",
+      "origin": "Pipx: yt-dlp; Flatpak: ytDownloader, Parabolic",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 30,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Descargador de vídeo/audio en CLI; sustituye a youtube-dl.",
+      "targetName": "yt-dlp",
+      "apt": [
+        "yt-dlp"
+      ]
+    },
+    {
+      "id": "open-video-downloader",
+      "name": "Open Video Downloader",
+      "origin": "Open Video Downloader.desktop",
+      "category": "Multimedia",
+      "action": "skip",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Sustituido por yt-dlp/JDownloader.",
+      "targetName": "Open Video Downloader",
+      "apt": null
+    },
+    {
+      "id": "blanket",
+      "name": "Blanket (sonido ambiental)",
+      "origin": "Flatpak: Blanket",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": "com.rafaelmardojai.Blanket",
+      "arch": "any",
+      "optional": false,
+      "notes": "Sin equivalente de escritorio.",
+      "targetName": "Blanket (sonido ambiental)",
+      "apt": null
+    },
+    {
+      "id": "deemix",
+      "name": "Deemix GUI",
+      "origin": "APT: deemix-gui; /opt/deemix-gui",
+      "category": "Multimedia",
+      "action": "manual",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Deemix no tiene paquete mantenido; usa la version web o compilalo. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Deemix GUI",
+      "apt": null
+    },
+    {
+      "id": "timidity",
+      "name": "TiMidity++",
+      "origin": "APT: timidity",
+      "category": "Multimedia",
+      "action": "manual",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "TiMidity++ depende de repositorios externos en Ubuntu; usa FluidSynth si solo necesitas MIDI. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "TiMidity++",
+      "apt": null
+    },
+    {
+      "id": "kazam",
+      "name": "Kazam",
+      "origin": "APT: kazam",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Kazam no esta en Ubuntu reciente; vokoscreenNG es el equivalente instalable. En C50 revisa si ya está instalado; el script lo detecta por dpkg. Disponible también como paquete APT en C50.",
+      "targetName": "Kazam",
+      "apt": [
+        "kazam"
+      ]
+    },
+    {
+      "id": "vokoscreen",
+      "name": "vokoscreenNG",
+      "origin": "Flatpak: vokoscreenNG",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": "com.github.vkohaupt.vokoscreenNG",
+      "arch": "any",
+      "optional": false,
+      "notes": "Sustituido por OBS Studio.",
+      "targetName": "vokoscreenNG",
+      "apt": null
+    },
+    {
+      "id": "gscan2pdf",
+      "name": "gscan2pdf",
+      "origin": "APT: gscan2pdf",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Escaneo y OCR a PDF; requiere escáner compatible con SANE.",
+      "targetName": "gscan2pdf",
+      "apt": [
+        "gscan2pdf"
+      ]
+    },
+    {
+      "id": "molotov",
+      "name": "Molotov TV",
+      "origin": "APT: molotov",
+      "category": "Multimedia",
+      "action": "skip",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Molotov TV es un servicio web; usalo desde el navegador.",
+      "targetName": "Molotov TV",
+      "apt": null
+    },
+    {
+      "id": "spotiflyer",
+      "name": "Spotiflyer",
+      "origin": "/opt/spotiflyer",
+      "category": "Multimedia",
+      "action": "skip",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Spotiflyer es un script de Spotify Connect; usa Spotify oficial.",
+      "targetName": "Spotiflyer",
+      "apt": null
+    },
+    {
+      "id": "upscayl",
+      "name": "Upscayl",
+      "origin": "Flatpak: Upscayl",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 250,
+      "flatpak": "org.upscayl.Upscayl",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Upscayl",
+      "apt": null
+    },
+    {
+      "id": "ruffle",
+      "name": "Ruffle",
+      "origin": "Flatpak: Ruffle",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 60,
+      "flatpak": "rs.ruffle.Ruffle",
+      "arch": "any",
+      "optional": false,
+      "notes": "Emulador de Flash; sustituye a la antigua Flash Player.",
+      "targetName": "Ruffle",
+      "apt": null
+    },
+    {
+      "id": "libreoffice",
+      "name": "LibreOffice",
+      "origin": "APT: libreoffice-help-es, libreoffice-l10n-es",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 500,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Instala también los paquetes de idioma español si los necesitas: libreoffice-langpack-es.",
+      "targetName": "LibreOffice",
+      "apt": [
+        "libreoffice"
+      ]
+    },
+    {
+      "id": "calibre",
+      "name": "calibre",
+      "origin": "APT: calibre",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 350,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "calibre",
+      "apt": [
+        "calibre"
+      ]
+    },
+    {
+      "id": "keepassxc",
+      "name": "KeePassXC",
+      "origin": "APT: keepassxc",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 80,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "KeePassXC",
+      "apt": [
+        "keepassxc"
+      ]
+    },
+    {
+      "id": "poppler",
+      "name": "Poppler (pdfinfo, pdftotext)",
+      "origin": "APT: xpdf",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 30,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Sustituye a xpdf en CLI.",
+      "targetName": "Poppler (pdfinfo, pdftotext)",
+      "apt": [
+        "poppler-utils"
+      ]
+    },
+    {
+      "id": "okular",
+      "name": "Okular",
+      "origin": "Flatpak: Okular",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Visor nativo de PDF; para CLI se instala poppler.",
+      "targetName": "Okular",
+      "apt": [
+        "okular"
+      ]
+    },
+    {
+      "id": "pdftk",
+      "name": "pdftk-java",
+      "origin": "APT: pdftk-java",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 40,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "pdftk-java",
+      "apt": [
+        "pdftk-java"
+      ]
+    },
+    {
+      "id": "pdfmix",
+      "name": "PDF Mix Tool",
+      "origin": "Flatpak: PDF Mix Tool",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": "eu.scarpetta.PDFMixTool",
+      "arch": "any",
+      "optional": false,
+      "notes": "Equivalente nativo: combinar archivos en Preview.",
+      "targetName": "PDF Mix Tool",
+      "apt": null
+    },
+    {
+      "id": "jsignpdf",
+      "name": "JSignPdf",
+      "origin": "Flatpak: JSignPdf",
+      "category": "Productividad",
+      "action": "manual",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "JSignPdf esta en un repositorio Flatpak externo; anade el remote o descarga el JAR desde signdocumentos. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "JSignPdf",
+      "apt": null
+    },
+    {
+      "id": "filezilla",
+      "name": "FileZilla",
+      "origin": "APT: filezilla",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 60,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Cliente FTP/SFTP/WebDAV nativo en Ubuntu, sin dependencia de escritorio.",
+      "targetName": "FileZilla",
+      "apt": [
+        "filezilla"
+      ]
+    },
+    {
+      "id": "bleachbit",
+      "name": "BleachBit",
+      "origin": "APT: bleachbit",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Limpieza de sistema; equivalente a las utilidades de limpieza de macOS.",
+      "targetName": "BleachBit",
+      "apt": [
+        "bleachbit"
+      ]
+    },
+    {
+      "id": "gparted",
+      "name": "GParted",
+      "origin": "APT: gparted",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Editor de particiones; se instala desde apt en cualquier escritorio.",
+      "targetName": "GParted",
+      "apt": [
+        "gparted"
+      ]
+    },
+    {
+      "id": "parted",
+      "name": "parted, fdisk, gdisk",
+      "origin": "APT: parted, fdisk",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Particionamiento desde terminal, independiente del escritorio.",
+      "targetName": "parted, fdisk, gdisk",
+      "apt": [
+        "parted",
+        "gdisk"
+      ]
+    },
+    {
+      "id": "timeshift",
+      "name": "Snapper (equivalente a Timeshift)",
+      "origin": "APT: timeshift",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Timeshift no esta en Ubuntu; se instala Snapper para instantaneas Btrfs.",
+      "targetName": "Snapper (equivalente a Timeshift)",
+      "apt": [
+        "snapper"
+      ]
+    },
+    {
+      "id": "seahorse",
+      "name": "Seahorse",
+      "origin": "APT: seahorse",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Seahorse",
+      "apt": [
+        "seahorse"
+      ]
+    },
+    {
+      "id": "variety",
+      "name": "Variety",
+      "origin": "APT: variety",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Variety",
+      "apt": [
+        "variety"
+      ]
+    },
+    {
+      "id": "sweeper",
+      "name": "Sweeper",
+      "origin": "APT: sweeper",
+      "category": "Productividad",
+      "action": "skip",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Sustituido por BleachBit para limpieza de sistema.",
+      "targetName": "Sweeper",
+      "apt": null
+    },
+    {
+      "id": "abiword",
+      "name": "AbiWord",
+      "origin": "APT: abiword",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Procesador de texto ligero; alternativa a LibreOffice Writer.",
+      "targetName": "AbiWord",
+      "apt": [
+        "abiword"
+      ]
+    },
+    {
+      "id": "gnumeric",
+      "name": "Gnumeric",
+      "origin": "APT: gnumeric",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Hoja de cálculo ligera; alternativa a LibreOffice Calc.",
+      "targetName": "Gnumeric",
+      "apt": [
+        "gnumeric"
+      ]
+    },
+    {
+      "id": "simple-scan",
+      "name": "Simple Scan",
+      "origin": "APT: simple-scan",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Simple Scan",
+      "apt": [
+        "simple-scan"
+      ]
+    },
+    {
+      "id": "autofirma",
+      "name": "AutoFirma / Configurador FNMT",
+      "origin": "APT: autofirma, configuradorfnmt",
+      "category": "Productividad",
+      "action": "manual",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "AutoFirma/Configurador FNMT no tiene paquete Ubuntu; descarga el JAR oficial de la FNMT. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "AutoFirma / Configurador FNMT",
+      "apt": null
+    },
+    {
+      "id": "passes",
+      "name": "Passes",
+      "origin": "Flatpak: Pases",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": "me.sanchezrodriguez.passes",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Passes",
+      "apt": null
+    },
+    {
+      "id": "impression",
+      "name": "Impression",
+      "origin": "Flatpak: Impresión",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": "io.gitlab.adhami3310.Impression",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Impression",
+      "apt": null
+    },
+    {
+      "id": "save-desktop",
+      "name": "Save Desktop",
+      "origin": "Flatpak: Save Desktop",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": "io.github.vikdevelop.SaveDesktop",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Save Desktop",
+      "apt": null
+    },
+    {
+      "id": "xcode-clt",
+      "name": "Xcode Command Line Tools",
+      "origin": "Requisito de Homebrew",
+      "category": "Desarrollo",
+      "action": "skip",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Es exclusivo de macOS. En Ubuntu equivalen gcc, make y el grupo build-essential.",
+      "targetName": "Xcode Command Line Tools",
+      "apt": null
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "origin": "APT: git",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 100,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Git",
+      "apt": [
+        "git"
+      ]
+    },
+    {
+      "id": "gh",
+      "name": "GitHub CLI",
+      "origin": "APT: gh",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 50,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "GitHub CLI",
+      "apt": [
+        "gh"
+      ]
+    },
+    {
+      "id": "glab",
+      "name": "GitLab CLI",
+      "origin": "APT: glab",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 50,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "GitLab CLI",
+      "apt": [
+        "glab"
+      ]
+    },
+    {
+      "id": "powershell",
+      "name": "PowerShell 7",
+      "origin": "APT: powershell",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 200,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "PowerShell requiere el repositorio de Microsoft para Ubuntu. En C50 revisa si ya está instalado; el script lo detecta por dpkg. Disponible también como paquete APT en C50.",
+      "targetName": "PowerShell 7",
+      "apt": [
+        "powershell"
+      ]
+    },
+    {
+      "id": "dotnet-sdk",
+      "name": ".NET SDK",
+      "origin": "APT: dotnet-sdk-10.0",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 1200,
+      "flatpak": null,
+      "arch": "any",
+      "optional": true,
+      "notes": "Si la version 10.0 no esta en tu Ubuntu, instala la disponible desde Microsoft.",
+      "targetName": ".NET SDK",
+      "apt": [
+        "dotnet-sdk-10.0"
+      ]
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "origin": "APT: golang-go, golang-1.26",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 300,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Go",
+      "apt": [
+        "golang"
+      ]
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "origin": "APT: rustc, rustfmt",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 250,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "rustup instala la toolchain estable; equivalente a rustc + rustfmt.",
+      "targetName": "Rust",
+      "apt": [
+        "rust",
+        "cargo"
+      ]
+    },
+    {
+      "id": "python",
+      "name": "Python 3",
+      "origin": "APT: python3, python3-pip, python3-venv",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 150,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Incluye pip y venv.",
+      "targetName": "Python 3",
+      "apt": [
+        "python3",
+        "python3-pip"
+      ]
+    },
+    {
+      "id": "pipx",
+      "name": "pipx",
+      "origin": "APT: pipx",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Gestor usado por el script para las herramientas Python.",
+      "targetName": "pipx",
+      "apt": [
+        "pipx"
+      ]
+    },
+    {
+      "id": "cmake",
+      "name": "CMake",
+      "origin": "APT: cmake",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 100,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "CMake",
+      "apt": [
+        "cmake"
+      ]
+    },
+    {
+      "id": "make",
+      "name": "GNU Make",
+      "origin": "APT: make",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "GNU Make",
+      "apt": [
+        "make"
+      ]
+    },
+    {
+      "id": "gcc",
+      "name": "GCC",
+      "origin": "APT: gcc, g++, build-essential",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 200,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Apple Clang ya viene con Xcode CLT; GCC es el equivalente a gcc/g++.",
+      "targetName": "GCC",
+      "apt": [
+        "gcc",
+        "gcc-c++"
+      ]
+    },
+    {
+      "id": "ninja",
+      "name": "Ninja",
+      "origin": "APT: ninja-build",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Ninja",
+      "apt": [
+        "ninja-build"
+      ]
+    },
+    {
+      "id": "meson",
+      "name": "Meson",
+      "origin": "APT: meson",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 30,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Meson",
+      "apt": [
+        "meson"
+      ]
+    },
+    {
+      "id": "autoconf",
+      "name": "Autoconf",
+      "origin": "APT: autoconf",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Autoconf",
+      "apt": [
+        "autoconf"
+      ]
+    },
+    {
+      "id": "automake",
+      "name": "Automake",
+      "origin": "APT: automake",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Automake",
+      "apt": [
+        "automake"
+      ]
+    },
+    {
+      "id": "libtool",
+      "name": "Libtool",
+      "origin": "APT: libtool",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Libtool",
+      "apt": [
+        "libtool"
+      ]
+    },
+    {
+      "id": "pkgconf",
+      "name": "pkgconf",
+      "origin": "APT: pkg-config, pkgconf",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "pkgconf",
+      "apt": [
+        "pkgconf-pkg-config"
+      ]
+    },
+    {
+      "id": "swig",
+      "name": "SWIG",
+      "origin": "APT: swig",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 30,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "SWIG",
+      "apt": [
+        "swig"
+      ]
+    },
+    {
+      "id": "xmlto",
+      "name": "xmlto",
+      "origin": "APT: xmlto",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "xmlto",
+      "apt": [
+        "xmlto"
+      ]
+    },
+    {
+      "id": "psutils",
+      "name": "PSUtils",
+      "origin": "APT: psutils; Linuxbrew: psutils",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "PSUtils",
+      "apt": [
+        "psutils"
+      ]
+    },
+    {
+      "id": "mono",
+      "name": "Mono",
+      "origin": "APT: mono-devel, mono-runtime",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 200,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Runtime y compilador Mono; el runtime gráfico se instala con mono-complete si hace falta.",
+      "targetName": "Mono",
+      "apt": [
+        "mono-devel"
+      ]
+    },
+    {
+      "id": "packer",
+      "name": "HashiCorp Packer",
+      "origin": "APT: packer; ~/.local/bin/packer",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 100,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Packer requiere el repositorio de HashiCorp. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "HashiCorp Packer",
+      "apt": null
+    },
+    {
+      "id": "vagrant",
+      "name": "Vagrant",
+      "origin": "APT: vagrant; /opt/vagrant",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 250,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Vagrant",
+      "apt": [
+        "vagrant"
+      ]
+    },
+    {
+      "id": "docker-desktop",
+      "name": "Docker Desktop",
+      "origin": "APT: docker-ce, docker-desktop; /opt/docker-desktop",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 1800,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Docker Desktop para Linux tiene RPM propio; alternativa Ubuntu: podman. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Docker Desktop",
+      "apt": null
+    },
+    {
+      "id": "virtualbox",
+      "name": "VirtualBox",
+      "origin": "APT: virtualbox",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 600,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "VirtualBox requiere repositorios adicionales y el repo de Oracle; el script puede habilitar repositorios adicionales con --enable-nonfree pero el RPM de Oracle se descarga aparte. En C50 revisa si ya está instalado; el script lo detecta por dpkg. Disponible también como paquete APT en C50.",
+      "targetName": "VirtualBox",
+      "apt": [
+        "virtualbox"
+      ]
+    },
+    {
+      "id": "utm",
+      "name": "UTM",
+      "origin": "APT: qemu-system, virt-manager, gnome-boxes",
+      "category": "Desarrollo",
+      "action": "skip",
+      "sizeMB": 500,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "UTM es exclusivo de macOS; en Ubuntu usa GNOME Boxes, Virt Manager o QEMU.",
+      "targetName": "UTM",
+      "apt": null
+    },
+    {
+      "id": "qemu",
+      "name": "QEMU",
+      "origin": "APT: qemu-system, qemu-utils",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 300,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "CLI; para interfaz gráfica se instala UTM.",
+      "targetName": "QEMU",
+      "apt": [
+        "qemu",
+        "qemu-kvm"
+      ]
+    },
+    {
+      "id": "arm-toolchain",
+      "name": "GCC ARM embedded",
+      "origin": "APT: gcc-arm-none-eabi",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 700,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "gcc-arm-none-eabi no viene en Ubuntu base; descarga el toolchain desde Arm Developer. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "GCC ARM embedded",
+      "apt": null
+    },
+    {
+      "id": "cdrdao",
+      "name": "cdrdao",
+      "origin": "APT: cdrdao",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "cdrdao",
+      "apt": [
+        "cdrdao"
+      ]
+    },
+    {
+      "id": "k3b",
+      "name": "K3B / Brasero",
+      "origin": "APT: k3b, brasero",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Grabación de discos: también disponible Brasero desde apt.",
+      "targetName": "K3B / Brasero",
+      "apt": [
+        "k3b"
+      ]
+    },
+    {
+      "id": "nsis",
+      "name": "NSIS",
+      "origin": "APT: nsis",
+      "category": "Desarrollo",
+      "action": "skip",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "NSIS crea instaladores de Windows; no es necesario en Ubuntu.",
+      "targetName": "NSIS",
+      "apt": null
+    },
+    {
+      "id": "wine",
+      "name": "Wine / Bottles / Lutris / Protontricks",
+      "origin": "APT: winehq-devel, winetricks; Flatpak: Bottles, Lutris",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": true,
+      "notes": "Wine esta en repositorios adicionales; requiere --enable-nonfree.",
+      "targetName": "Wine / Bottles / Lutris / Protontricks",
+      "apt": [
+        "wine"
+      ]
+    },
+    {
+      "id": "crossover",
+      "name": "CrossOver",
+      "origin": "Equivalente opcional a Wine",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 800,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "CrossOver es de pago; descargalo desde CodeWeavers. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "CrossOver",
+      "apt": null
+    },
+    {
+      "id": "whisky",
+      "name": "Whisky",
+      "origin": "Equivalente opcional a Bottles",
+      "category": "Desarrollo",
+      "action": "skip",
+      "sizeMB": 300,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Whisky es exclusivo de macOS; en Ubuntu usa Wine o Bottles desde repositorios adicionales.",
+      "targetName": "Whisky",
+      "apt": null
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "origin": "/usr/local/bin/ollama",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 500,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Ollama se instala con su script oficial: curl -fsSL https://ollama.com/install.sh | sh. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Ollama",
+      "apt": null
+    },
+    {
+      "id": "scrcpy",
+      "name": "scrcpy",
+      "origin": "/usr/local/bin/scrcpy",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Controlar Android por USB/Wi-Fi.",
+      "targetName": "scrcpy",
+      "apt": [
+        "scrcpy"
+      ]
+    },
+    {
+      "id": "packettracer",
+      "name": "Cisco Packet Tracer",
+      "origin": "/opt/pt/packettracer.AppImage",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Cisco Packet Tracer requiere cuenta Cisco y descarga manual. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Cisco Packet Tracer",
+      "apt": null
+    },
+    {
+      "id": "aider",
+      "name": "Aider",
+      "origin": "Linuxbrew: aider",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 30,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Herramienta Python: pipx install aider-chat. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Aider",
+      "apt": null
+    },
+    {
+      "id": "gamdl",
+      "name": "gamdl",
+      "origin": "Linuxbrew: gamdl",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Herramienta Python: pipx install gamdl. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "gamdl",
+      "apt": null
+    },
+    {
+      "id": "msdl",
+      "name": "msdl",
+      "origin": "Linuxbrew: msdl-cli",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Herramienta Python: pipx install msdl. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "msdl",
+      "apt": null
+    },
+    {
+      "id": "streamrip",
+      "name": "streamrip",
+      "origin": "Linuxbrew: streamrip",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Herramienta Python: pipx install streamrip. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "streamrip",
+      "apt": null
+    },
+    {
+      "id": "theharvester",
+      "name": "theHarvester",
+      "origin": "Linuxbrew: theharvester",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Herramienta Python: pipx install theHarvester. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "theHarvester",
+      "apt": null
+    },
+    {
+      "id": "calcure",
+      "name": "Calcure",
+      "origin": "Pipx: calcure",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Herramienta Python: pipx install calcure. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Calcure",
+      "apt": null
+    },
+    {
+      "id": "gallery-dl",
+      "name": "gallery-dl",
+      "origin": "Pipx: gallery-dl",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "gallery-dl",
+      "apt": [
+        "gallery-dl"
+      ]
+    },
+    {
+      "id": "internetarchive",
+      "name": "Internet Archive CLI",
+      "origin": "Pipx: internetarchive",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Herramienta Python: pipx install internetarchive. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Internet Archive CLI",
+      "apt": null
+    },
+    {
+      "id": "visidata",
+      "name": "VisiData",
+      "origin": "Pipx: visidata",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "VisiData",
+      "apt": [
+        "visidata"
+      ]
+    },
+    {
+      "id": "svtplay-dl",
+      "name": "svtplay-dl",
+      "origin": "Pipx: svtplay-dl",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Herramienta Python: pipx install svtplay-dl. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "svtplay-dl",
+      "apt": null
+    },
+    {
+      "id": "sherlock",
+      "name": "Sherlock",
+      "origin": "Pipx: sherlock-project",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Herramienta Python: pipx install sherlock-project. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Sherlock",
+      "apt": null
+    },
+    {
+      "id": "ddgs",
+      "name": "ddgs",
+      "origin": "Pipx: ddgs",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Herramienta Python: pipx install ddgs. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "ddgs",
+      "apt": null
+    },
+    {
+      "id": "spotdl",
+      "name": "spotdl",
+      "origin": "Pipx: spotdl",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Herramienta Python: pipx install spotdl. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "spotdl",
+      "apt": null
+    },
+    {
+      "id": "pdf2docx",
+      "name": "pdf2docx",
+      "origin": "Pipx: pdf2docx",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Herramienta Python: pipx install pdf2docx. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "pdf2docx",
+      "apt": null
+    },
+    {
+      "id": "onionsearch",
+      "name": "onionsearch",
+      "origin": "Pipx: onionsearch",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Herramienta Python: pipx install onionsearch. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "onionsearch",
+      "apt": null
+    },
+    {
+      "id": "youtube-dl",
+      "name": "youtube-dl",
+      "origin": "Pipx: youtube-dl",
+      "category": "Desarrollo",
+      "action": "skip",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Sustituido por yt-dlp, que si esta en Ubuntu.",
+      "targetName": "youtube-dl",
+      "apt": null
+    },
+    {
+      "id": "twitch-dl",
+      "name": "twitch-dl",
+      "origin": "Pipx: twitch-dl",
+      "category": "Desarrollo",
+      "action": "manual",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Herramienta Python: pipx install twitch-dl. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "twitch-dl",
+      "apt": null
+    },
+    {
+      "id": "topgrade",
+      "name": "topgrade",
+      "origin": "APT: topgrade",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "topgrade",
+      "apt": [
+        "topgrade"
+      ]
+    },
+    {
+      "id": "jq",
+      "name": "jq",
+      "origin": "APT: jq",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 5,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "El propio script lo instala para leer el catálogo.",
+      "targetName": "jq",
+      "apt": [
+        "jq"
+      ]
+    },
+    {
+      "id": "shellcheck",
+      "name": "ShellCheck",
+      "origin": "APT: shellcheck",
+      "category": "Desarrollo",
+      "action": "install",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "ShellCheck",
+      "apt": [
+        "ShellCheck"
+      ]
+    },
+    {
+      "id": "wireshark",
+      "name": "Wireshark",
+      "origin": "APT: wireshark",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 100,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "CLI e interfaz gráfica se instalan juntos desde apt; no requiere escritorio concreto.",
+      "targetName": "Wireshark",
+      "apt": [
+        "wireshark"
+      ]
+    },
+    {
+      "id": "aircrack-ng",
+      "name": "aircrack-ng",
+      "origin": "APT: aircrack-ng",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 30,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "aircrack-ng",
+      "apt": [
+        "aircrack-ng"
+      ]
+    },
+    {
+      "id": "reaver",
+      "name": "Reaver",
+      "origin": "APT: reaver",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Reaver",
+      "apt": [
+        "reaver"
+      ]
+    },
+    {
+      "id": "wifite",
+      "name": "Wifite",
+      "origin": "APT: wifite",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Wifite no suele estar en Ubuntu; usa aircrack-ng desde repositorio. En C50 revisa si ya está instalado; el script lo detecta por dpkg. Disponible también como paquete APT en C50.",
+      "targetName": "Wifite",
+      "apt": [
+        "wifite"
+      ]
+    },
+    {
+      "id": "cloudflare-warp",
+      "name": "Cloudflare WARP",
+      "origin": "APT: cloudflare-warp",
+      "category": "Redes",
+      "action": "manual",
+      "sizeMB": 100,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "WARP requiere el repositorio oficial de Cloudflare. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Cloudflare WARP",
+      "apt": null
+    },
+    {
+      "id": "windscribe",
+      "name": "Windscribe",
+      "origin": "/opt/windscribe",
+      "category": "Redes",
+      "action": "manual",
+      "sizeMB": 100,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Windscribe publica RPM propio en windscribe.com. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Windscribe",
+      "apt": null
+    },
+    {
+      "id": "sshfs",
+      "name": "SSHFS",
+      "origin": "APT: sshfs (macOS: macFUSE)",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Instalar macFUSE desde macfuse.dev y después `brew install sshfs`.",
+      "targetName": "SSHFS",
+      "apt": [
+        "fuse-sshfs"
+      ]
+    },
+    {
+      "id": "speedtest",
+      "name": "speedtest-cli",
+      "origin": "APT: speedtest-cli",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "speedtest-cli",
+      "apt": [
+        "speedtest-cli"
+      ]
+    },
+    {
+      "id": "curl",
+      "name": "curl",
+      "origin": "APT: curl",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "curl",
+      "apt": [
+        "curl"
+      ]
+    },
+    {
+      "id": "wget",
+      "name": "wget",
+      "origin": "APT: wget",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "wget",
+      "apt": [
+        "wget"
+      ]
+    },
+    {
+      "id": "aria2",
+      "name": "aria2",
+      "origin": "APT: aria2",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "aria2",
+      "apt": [
+        "aria2"
+      ]
+    },
+    {
+      "id": "rsync",
+      "name": "rsync",
+      "origin": "APT: rsync",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "rsync",
+      "apt": [
+        "rsync"
+      ]
+    },
+    {
+      "id": "openssh-server",
+      "name": "Servidor SSH",
+      "origin": "APT: openssh-server",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Activar en Ajustes del sistema > General > Compartir.",
+      "targetName": "Servidor SSH",
+      "apt": [
+        "openssh-server"
+      ]
+    },
+    {
+      "id": "xrdp",
+      "name": "xrdp",
+      "origin": "APT: xrdp",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Servidor RDP para acceder desde Windows; funciona con cualquier escritorio.",
+      "targetName": "xrdp",
+      "apt": [
+        "xrdp"
+      ]
+    },
+    {
+      "id": "samba",
+      "name": "Samba / smbclient",
+      "origin": "APT: samba, smbclient",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Samba / smbclient",
+      "apt": [
+        "samba",
+        "samba-client"
+      ]
+    },
+    {
+      "id": "waydroid",
+      "name": "Waydroid",
+      "origin": "Waydroid.desktop",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Waydroid no esta en Ubuntu base; requiere modulo kernel y sesion Wayland compatible. En C50 revisa si ya está instalado; el script lo detecta por dpkg. Disponible también como paquete APT en C50.",
+      "targetName": "Waydroid",
+      "apt": [
+        "waydroid"
+      ]
+    },
+    {
+      "id": "steam",
+      "name": "Steam",
+      "origin": "APT: steam-launcher; steam.desktop",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 500,
+      "flatpak": null,
+      "arch": "any",
+      "optional": true,
+      "notes": "Steam requiere repositorios adicionales o el repo oficial de Steam.",
+      "targetName": "Steam",
+      "apt": [
+        "steam"
+      ]
+    },
+    {
+      "id": "dosbox",
+      "name": "DOSBox",
+      "origin": "APT: dosbox; ~/.local/bin/dosbox-x",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "DOSBox",
+      "apt": [
+        "dosbox"
+      ]
+    },
+    {
+      "id": "dosbox-x",
+      "name": "DOSBox-X",
+      "origin": "Flatpak: DOSBox-X",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 30,
+      "flatpak": "com.dosbox_x.DOSBox-X",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "DOSBox-X",
+      "apt": null
+    },
+    {
+      "id": "gzdoom",
+      "name": "GZDoom",
+      "origin": "APT: gzdoom",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 80,
+      "flatpak": null,
+      "arch": "any",
+      "optional": true,
+      "notes": "Puede requerir repositorios adicionales segun la version de Ubuntu.",
+      "targetName": "GZDoom",
+      "apt": [
+        "gzdoom"
+      ]
+    },
+    {
+      "id": "chocolate-doom",
+      "name": "Chocolate Doom",
+      "origin": "APT: chocolate-doom",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Chocolate Doom",
+      "apt": [
+        "chocolate-doom"
+      ]
+    },
+    {
+      "id": "zandronum",
+      "name": "Zandronum",
+      "origin": "APT: zandronum",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 100,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Zandronum no tiene paquete Ubuntu estable; usa GZDoom o descargalo. En C50 revisa si ya está instalado; el script lo detecta por dpkg. Disponible también como paquete APT en C50.",
+      "targetName": "Zandronum",
+      "apt": [
+        "zandronum"
+      ]
+    },
+    {
+      "id": "xonotic",
+      "name": "Xonotic",
+      "origin": "Flatpak: Xonotic",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 150,
+      "flatpak": "org.xonotic.Xonotic",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Xonotic",
+      "apt": null
+    },
+    {
+      "id": "retroarch",
+      "name": "RetroArch",
+      "origin": "Flatpak: RetroArch",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 150,
+      "flatpak": "org.libretro.RetroArch",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "RetroArch",
+      "apt": null
+    },
+    {
+      "id": "ppsspp",
+      "name": "PPSSPP",
+      "origin": "Flatpak: PPSSPP",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 150,
+      "flatpak": "org.ppsspp.PPSSPP",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "PPSSPP",
+      "apt": null
+    },
+    {
+      "id": "mupen64plus",
+      "name": "Mupen64Plus",
+      "origin": "APT: mupen64plus, mupen64plus-qt",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 50,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Mupen64Plus",
+      "apt": [
+        "mupen64plus"
+      ]
+    },
+    {
+      "id": "scummvm",
+      "name": "ScummVM",
+      "origin": "APT: scummvm (dependencia)",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 60,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "ScummVM",
+      "apt": [
+        "scummvm"
+      ]
+    },
+    {
+      "id": "86box",
+      "name": "86Box",
+      "origin": "Flatpak: 86Box",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 100,
+      "flatpak": "net._86box._86Box",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "86Box",
+      "apt": null
+    },
+    {
+      "id": "heroic",
+      "name": "Heroic Games Launcher",
+      "origin": "Flatpak: Heroic",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 200,
+      "flatpak": "com.heroicgameslauncher.hgl",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Heroic Games Launcher",
+      "apt": null
+    },
+    {
+      "id": "freeciv",
+      "name": "Freeciv",
+      "origin": "Flatpak: Freeciv Qt",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 80,
+      "flatpak": "org.freeciv.qt",
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Freeciv",
+      "apt": null
+    },
+    {
+      "id": "doomseeker",
+      "name": "Doomseeker",
+      "origin": "APT: doomseeker",
+      "category": "Juegos",
+      "action": "manual",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Descarga desde doomseeker.com; no hay paquete Ubuntu. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Doomseeker",
+      "apt": null
+    },
+    {
+      "id": "ecwolf",
+      "name": "ECWolf",
+      "origin": "APT: ecwolf",
+      "category": "Juegos",
+      "action": "manual",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "ECWolf puede compilarse; no hay paquete estable en Ubuntu. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "ECWolf",
+      "apt": null
+    },
+    {
+      "id": "openarena",
+      "name": "OpenArena",
+      "origin": "APT: openarena",
+      "category": "Juegos",
+      "action": "manual",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Usa Flatpak si esta disponible o descarga desde openarena.com. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "OpenArena",
+      "apt": null
+    },
+    {
+      "id": "assaultcube",
+      "name": "AssaultCube",
+      "origin": "Flatpak: AssaultCube",
+      "category": "Juegos",
+      "action": "manual",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Descarga desde assaultcube.cc. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "AssaultCube",
+      "apt": null
+    },
+    {
+      "id": "urbanterror",
+      "name": "Urban Terror",
+      "origin": "Flatpak: Urban Terror",
+      "category": "Juegos",
+      "action": "manual",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Descarga desde urbanterror.info. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Urban Terror",
+      "apt": null
+    },
+    {
+      "id": "librequake",
+      "name": "LibreQuake",
+      "origin": "Flatpak: LibreQuake",
+      "category": "Juegos",
+      "action": "manual",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Descarga desde github.com/Shpoike/Quakespasm. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "LibreQuake",
+      "apt": null
+    },
+    {
+      "id": "yamagi",
+      "name": "Yamagi Quake II",
+      "origin": "Flatpak: Yamagi Q2",
+      "category": "Juegos",
+      "action": "manual",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Descarga desde yamagi.quakeone.com. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "Yamagi Quake II",
+      "apt": null
+    },
+    {
+      "id": "mednafen",
+      "name": "Mednafen / Mednaffe",
+      "origin": "APT: mednafen, mednaffe",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "RetroArch cubre los mismos núcleos.",
+      "targetName": "Mednafen / Mednaffe",
+      "apt": [
+        "mednafen"
+      ]
+    },
+    {
+      "id": "pokemmo",
+      "name": "PokéMMO Installer",
+      "origin": "pokemmo-installer.desktop",
+      "category": "Juegos",
+      "action": "manual",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Pokemon MMO requiere descarga oficial y cuenta. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "PokéMMO Installer",
+      "apt": null
+    },
+    {
+      "id": "faugus",
+      "name": "Faugus Launcher",
+      "origin": "Flatpak: Faugus",
+      "category": "Juegos",
+      "action": "skip",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Launcher especifico de Linux para Windows; usa Lutris/Bottles.",
+      "targetName": "Faugus Launcher",
+      "apt": null
+    },
+    {
+      "id": "wine-games",
+      "name": "WineCharm / WineZGUI / Lutris / Bottles",
+      "origin": "Flatpak: WineCharm, WineZGUI, Lutris, Bottles",
+      "category": "Juegos",
+      "action": "skip",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Usa Wine/Bottles/Lutris desde repositorios adicionales si necesitas juegos de Windows.",
+      "targetName": "WineCharm / WineZGUI / Lutris / Bottles",
+      "apt": null
+    },
+    {
+      "id": "homebrew",
+      "name": "Homebrew",
+      "origin": "Gestor usado por este script",
+      "category": "Sistema",
+      "action": "skip",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Linuxbrew no es necesario en Ubuntu: apt cubre estos paquetes.",
+      "targetName": "Homebrew",
+      "apt": null
+    },
+    {
+      "id": "stats",
+      "name": "Stats (monitor del sistema)",
+      "origin": "APT: cpu-x, hardinfo",
+      "category": "Sistema",
+      "action": "skip",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Stats es exclusivo de macOS; usa fastfetch, htop o btop.",
+      "targetName": "Stats (monitor del sistema)",
+      "apt": null
+    },
+    {
+      "id": "fastfetch",
+      "name": "fastfetch",
+      "origin": "APT: fastfetch",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 5,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "fastfetch",
+      "apt": [
+        "fastfetch"
+      ]
+    },
+    {
+      "id": "htop",
+      "name": "htop",
+      "origin": "APT: htop",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 5,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "htop",
+      "apt": [
+        "htop"
+      ]
+    },
+    {
+      "id": "btop",
+      "name": "btop",
+      "origin": "APT: btop",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 5,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "btop",
+      "apt": [
+        "btop"
+      ]
+    },
+    {
+      "id": "ncdu",
+      "name": "ncdu",
+      "origin": "APT: ncdu",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 5,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "ncdu",
+      "apt": [
+        "ncdu"
+      ]
+    },
+    {
+      "id": "lsof",
+      "name": "lsof",
+      "origin": "APT: lsof",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 5,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "lsof",
+      "apt": [
+        "lsof"
+      ]
+    },
+    {
+      "id": "p7zip",
+      "name": "7-Zip / p7zip",
+      "origin": "APT: 7zip, p7zip",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "7-Zip / p7zip",
+      "apt": [
+        "p7zip",
+        "p7zip-plugins"
+      ]
+    },
+    {
+      "id": "rar",
+      "name": "RAR",
+      "origin": "APT: unrar, unar, rar",
+      "category": "Sistema",
+      "action": "manual",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "RAR de WinRAR requiere repositorios adicionales Nonfree; usa 7z/p7zip para descomprimir. En C50 revisa si ya está instalado; el script lo detecta por dpkg.",
+      "targetName": "RAR",
+      "apt": null
+    },
+    {
+      "id": "unarchiver",
+      "name": "The Unarchiver",
+      "origin": "APT: unar, arj, lhasa",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 30,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "The Unarchiver",
+      "apt": [
+        "unar",
+        "unrar"
+      ]
+    },
+    {
+      "id": "xz",
+      "name": "xz-utils",
+      "origin": "APT: xz-utils",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "xz-utils",
+      "apt": [
+        "xz"
+      ]
+    },
+    {
+      "id": "zstd",
+      "name": "zstd",
+      "origin": "APT: zstd",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 10,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "zstd",
+      "apt": [
+        "zstd"
+      ]
+    },
+    {
+      "id": "pixz",
+      "name": "pixz",
+      "origin": "APT: pixz",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 5,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "pixz",
+      "apt": [
+        "pixz"
+      ]
+    },
+    {
+      "id": "zsync",
+      "name": "zsync",
+      "origin": "APT: zsync",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 5,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "zsync",
+      "apt": [
+        "zsync"
+      ]
+    },
+    {
+      "id": "lhasa",
+      "name": "lhasa",
+      "origin": "APT: lhasa",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 5,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "lhasa",
+      "apt": [
+        "lhasa"
+      ]
+    },
+    {
+      "id": "w3m",
+      "name": "w3m",
+      "origin": "APT: w3m",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 5,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "w3m",
+      "apt": [
+        "w3m"
+      ]
+    },
+    {
+      "id": "lynx",
+      "name": "lynx",
+      "origin": "APT: lynx",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 5,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "lynx",
+      "apt": [
+        "lynx"
+      ]
+    },
+    {
+      "id": "elinks",
+      "name": "elinks",
+      "origin": "APT: elinks",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Sin fórmula; equivalentes w3m y lynx.",
+      "targetName": "elinks",
+      "apt": [
+        "elinks"
+      ]
+    },
+    {
+      "id": "mactex",
+      "name": "MacTeX",
+      "origin": "APT: texlive-latex-extra, texlive-xetex, TinyTeX",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 3000,
+      "flatpak": null,
+      "arch": "any",
+      "optional": true,
+      "notes": "TeX Live completo: muy grande. Usa --include-optional solo si lo necesitas.",
+      "targetName": "MacTeX",
+      "apt": [
+        "texlive-scheme-full"
+      ]
+    },
+    {
+      "id": "aspell",
+      "name": "Aspell",
+      "origin": "APT: aspell-es",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Corrector ortográfico con diccionario español.",
+      "targetName": "Aspell",
+      "apt": [
+        "aspell",
+        "aspell-es"
+      ]
+    },
+    {
+      "id": "hunspell",
+      "name": "Hunspell",
+      "origin": "APT: hunspell-es, mythes-es, hyphen-es",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 20,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Hunspell",
+      "apt": [
+        "hunspell",
+        "hunspell-es"
+      ]
+    },
+    {
+      "id": "tesseract",
+      "name": "Tesseract OCR",
+      "origin": "APT: tesseract-ocr-spa",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 60,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Instalar también tesseract-lang para español.",
+      "targetName": "Tesseract OCR",
+      "apt": [
+        "tesseract"
+      ]
+    },
+    {
+      "id": "tesseract-lang",
+      "name": "Tesseract language data",
+      "origin": "APT: tesseract-ocr-spa",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 200,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "",
+      "targetName": "Tesseract language data",
+      "apt": [
+        "tesseract-langpack-spa"
+      ]
+    },
+    {
+      "id": "rosetta",
+      "name": "Rosetta 2",
+      "origin": "Requisito opcional en Apple Silicon",
+      "category": "Sistema",
+      "action": "skip",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "arm64",
+      "optional": false,
+      "notes": "Rosetta 2 es de macOS; Ubuntu ejecuta x86_64 de forma nativa o con qemu-user.",
+      "targetName": "Rosetta 2",
+      "apt": null
+    },
+    {
+      "id": "flatpak",
+      "name": "Flatpak / Flatseal / Warehouse",
+      "origin": "Flatpak y herramientas asociadas",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Gestor de aplicaciones sandbox; el script configura Flathub automáticamente.",
+      "targetName": "Flatpak / Flatseal / Warehouse",
+      "apt": [
+        "flatpak"
+      ]
+    },
+    {
+      "id": "time-machine",
+      "name": "Time Machine",
+      "origin": "APT: timeshift, rsync-time-backup",
+      "category": "Sistema",
+      "action": "skip",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Equivalente en Ubuntu: Snapper (Btrfs) o Timeshift desde PPA.",
+      "targetName": "Time Machine",
+      "apt": null
+    },
+    {
+      "id": "blanket-flatpak",
+      "name": "Flatseal",
+      "origin": "Flatpak: Flatseal",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": "com.github.tchx84.Flatseal",
+      "arch": "any",
+      "optional": false,
+      "notes": "Flatseal gestiona permisos de aplicaciones Flatpak en cualquier escritorio.",
+      "targetName": "Flatseal",
+      "apt": null
+    },
+    {
+      "id": "warehouse",
+      "name": "Warehouse",
+      "origin": "Flatpak: Warehouse",
+      "category": "Sistema",
+      "action": "skip",
+      "sizeMB": 0,
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Gestor de Flatpaks especifico de GNOME; usa apt/flatpak CLI o tu centro de software.",
+      "targetName": "Warehouse",
+      "apt": null
+    },
+    {
+      "id": "flatsweep",
+      "name": "Flatsweep",
+      "origin": "Flatpak: Flatsweep",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": "io.github.giantpinkrobots.flatsweep",
+      "arch": "any",
+      "optional": false,
+      "notes": "Limpia datos residuales de aplicaciones Flatpak.",
+      "targetName": "Flatsweep",
+      "apt": null
+    },
+    {
+      "id": "linux-theme-store",
+      "name": "Linux Theme Store",
+      "origin": "Flatpak: Linux Theme Store",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 0,
+      "flatpak": "io.github.debasish_patra_1987.linuxthemestore",
+      "arch": "any",
+      "optional": false,
+      "notes": "Tematización de aplicaciones; los temas del sistema se gestionan según el escritorio elegido.",
+      "targetName": "Linux Theme Store",
+      "apt": null
+    },
+    {
+      "id": "7zip",
+      "name": "7zip",
+      "origin": "APT: 7zip",
+      "targetName": "7zip",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "7zip"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "brave-browser",
+      "name": "brave-browser",
+      "origin": "APT: brave-browser",
+      "targetName": "brave-browser",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "brave-browser"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "ccd2iso",
+      "name": "ccd2iso",
+      "origin": "APT: ccd2iso",
+      "targetName": "ccd2iso",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "ccd2iso"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "hardinfo",
+      "name": "hardinfo",
+      "origin": "APT: hardinfo",
+      "targetName": "hardinfo",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "hardinfo"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "mkusb",
+      "name": "mkusb",
+      "origin": "APT: mkusb",
+      "targetName": "mkusb",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "mkusb"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "nala",
+      "name": "nala",
+      "origin": "APT: nala",
+      "targetName": "nala",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "nala"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "opera-stable",
+      "name": "opera-stable",
+      "origin": "APT: opera-stable",
+      "targetName": "opera-stable",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "opera-stable"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "ripgrep",
+      "name": "ripgrep",
+      "origin": "APT: ripgrep",
+      "targetName": "ripgrep",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "ripgrep"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "signal-desktop",
+      "name": "signal-desktop",
+      "origin": "APT: signal-desktop",
+      "targetName": "signal-desktop",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "signal-desktop"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "simple-cdd",
+      "name": "simple-cdd",
+      "origin": "APT: simple-cdd",
+      "targetName": "simple-cdd",
+      "category": "Multimedia",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "simple-cdd"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "steam-launcher",
+      "name": "steam-launcher",
+      "origin": "APT: steam-launcher",
+      "targetName": "steam-launcher",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "steam-launcher"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "synaptic",
+      "name": "synaptic",
+      "origin": "APT: synaptic",
+      "targetName": "synaptic",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "synaptic"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "tesseract-ocr-spa",
+      "name": "tesseract-ocr-spa",
+      "origin": "APT: tesseract-ocr-spa",
+      "targetName": "tesseract-ocr-spa",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "tesseract-ocr-spa"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "warp-terminal",
+      "name": "warp-terminal",
+      "origin": "APT: warp-terminal",
+      "targetName": "warp-terminal",
+      "category": "Redes",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "warp-terminal"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "winehq-devel",
+      "name": "winehq-devel",
+      "origin": "APT: winehq-devel",
+      "targetName": "winehq-devel",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "winehq-devel"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": true,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "winetricks",
+      "name": "winetricks",
+      "origin": "APT: winetricks",
+      "targetName": "winetricks",
+      "category": "Juegos",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "winetricks"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "xpdf",
+      "name": "xpdf",
+      "origin": "APT: xpdf",
+      "targetName": "xpdf",
+      "category": "Productividad",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "xpdf"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    },
+    {
+      "id": "xz-utils",
+      "name": "xz-utils",
+      "origin": "APT: xz-utils",
+      "targetName": "xz-utils",
+      "category": "Sistema",
+      "action": "install",
+      "sizeMB": 120,
+      "apt": [
+        "xz-utils"
+      ],
+      "flatpak": null,
+      "arch": "any",
+      "optional": false,
+      "notes": "Anadido desde el inventario real de C50."
+    }
+  ]
+}

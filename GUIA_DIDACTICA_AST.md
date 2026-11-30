@@ -1,0 +1,51 @@
+# Guía didáctica — Autoinstalador C50
+
+Esta guía acompaña a [`sc_autoinst_C50_C20`](README.md), cola mesma estructura que los
+proyeutos `sc_autoinst_*_C20`, pa l'equipu **C50** de la rede llocal
+(192.168.1.23).
+
+## 1. Objetivu
+
+Aprender a reinstalar de forma reproducible el software d'un equipu Linux, ensin
+depender del escritoriu y comprobando enantes los paquetes y l'espaciu del discu.
+
+## 2. Les pieces
+
+| Ficheru | Función |
+|---|---|
+| `autoinstall_c50.sh` | Orquestador: inventariu → discu → catálogu → plan → instalación → informes. |
+| `app-catalog.json` | 224 aplicaciones con equivalencies `apt`/Flatpak. |
+| `inventory-linux.json` | Inventariu de C50 (x86_64). |
+| `tools/inventory_linux.sh` | Rexenera l'inventariu (namás llectura). |
+| `tools/verify_catalog.py` | Valida'l catálogu ensin instalar nada. |
+| `scripts/mirror-*.sh` | Espeyu manual GitHub ⇄ GitLab. |
+| `.github/workflows/` | Espeyu automáticu GitHub → GitLab y CI. |
+| `.gitlab-ci.yml` | Validación y espeyu automáticu GitLab → GitHub. |
+
+## 3. Primer contautu (sin riesgu)
+
+```bash
+python3 tools/verify_catalog.py app-catalog.json
+./autoinstall_c50.sh --list | head -20
+./autoinstall_c50.sh --dry-run --report prueba
+cat prueba.tsv
+```
+
+`--dry-run` nun instala nada: namás amuesa discu, disponibilidad y plan.
+
+## 4. Discu ya instalación
+
+El script llee `lsblk` y `df`, reserva 15 GB por defectu (4 GB na Raspberry Pi)
+y aborta con códigu `2` con `--strict-space` si daqué nun cabe.
+`./autoinstall_c50.sh --yes --report instalacion` aplica'l plan por llotes.
+
+## 5. Espeyu y release
+
+1. GitHub → GitLab: `.github/workflows/mirror-to-gitlab.yml` (`GL_TOKEN`).
+2. GitLab → GitHub: `.gitlab-ci.yml` (`GH_TOKEN`).
+3. Release: `git tag v1.0.0 && git push --tags` crea'l ZIP en GitHub.
+
+## 6. Lo que NO fai
+
+Nun borra paquetes, nun instala escritorios, nun cambia'l cargador d'arranque
+y nun accede a otros equipos de la rede.
